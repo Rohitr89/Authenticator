@@ -15,4 +15,4 @@ know who's making the request without re-validating every time.
 - SecurityContext-based request-scoped user context for downstream access
 
 ## Tech
-Spring Boot, Spring Security, JWT, [DB], [whatever]
+Spring Boot, Spring Security, JWT, [MySQL]
